@@ -1,0 +1,274 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+/*---------BANNER-SECTION----------*/
+.food-munch-logo {
+  width: 90px;
+  height: 80px;
+}
+#navItem1 {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-weight: bold;
+}
+#navItem2 {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-weight: bold;
+}
+#navItem3 {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-weight: bold;
+}
+#navItem4 {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-weight: bold;
+}
+.Banner-section-bg-container{
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/foodmunch-banner-bg.png");
+    height: 100vh;
+    background-size: cover;
+}
+.Banner-Heading{
+    color: white;
+    font-family: "roboto";
+    font-size: 45px;
+    font-weight: 300;
+}
+.Banner-caption{
+    color: #f5f7fa;
+    font-family: "roboto";
+    font-size: 24px;
+    font-weight: 300;
+}
+.Custom-button{
+    color: white;
+    background-color: #d0b200;
+    width: 120px;
+    height: 45px;
+    border-width: 0;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+.Custome-outline-button{
+    color: #d0b200;
+    background-color: transparent;
+    width: 120px;
+    height: 45px;
+    border-radius: 8px;
+    border-style: soild;
+    border-width: 3px;
+    border-color: #d0b200;
+}
+/*-------------WHY CHOOSE SECTION----------*/
+.Wcu-section{
+    background-color: #f9fbfe;
+}
+.wcu-section-heading{
+    color: #183b56;
+    font-family: "roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+.wcu-section-description{
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+    }
+.wcu-card {
+  text-align: center;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #e5eaf4;
+  border-radius: 16px;
+}
+.wcu-card-image {
+  width: 87px;
+  height: 90px;
+}
+.wcu-card-title {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-size: 22px;
+  font-weight: 500;
+}
+.wcu-card-description {
+  color: #7b8794;
+  font-family: "Roboto";
+  font-size: 16px;
+}
+.offers {
+  color: #323f4b;
+  font-style: italic;
+  font-weight: 600;
+}
+/*---------EXPLORE-MENU-SECTION---------*/
+.explore-menu-section {
+    background-color: white;
+  }
+  .menu-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+  } 
+  .menu-item-image {
+    border-radius: 16px;
+  }
+  .menu-card-title {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 24px;
+  }
+  .menu-item-link {
+    color: #d0b200;
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .menu-item-card {
+    border-radius: 16px;
+  }
+/*------------PAYMENT & DELIVERY SECTION---------*/
+.Health-food-section {
+    background-color: white;
+}
+
+.health-food-name {
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    color: #100c5e;
+}
+
+.health-food-prgf {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 500;
+    color: #838387;
+}
+
+.button-custmize {
+    height: 45px;
+    width: 140px;
+    background-color: #b5ac09;
+    border-radius: 10px;
+    border-width: 0px;
+    color: #ffffff;
+    padding: 10px;
+    margin: 10px;
+
+}
+.delevier-payment-section {
+    background-color: white;
+}
+.delivery-payment-section-img {
+    width: 300px;
+}
+.delivery-payment-name {
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    color: #100c5e;
+}
+.delivery-payment-prgf {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 500;
+    color: #838387;
+}
+.delivery-payment-logs {
+    height: 50px;
+    width: 50px;
+    margin-right: 28px;
+}
+.Thanks-gift-section {
+    background-image:radial-gradient(rgb(210, 212, 187),yellow);
+    background-size: cover;
+}
+
+.Thanks-gift-name {
+    font-family: "Roboto";
+    font-size: 35px;
+    font-weight: bold;
+    color: #100c5e;
+
+}
+
+.Thanks-gift-prgf {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 500;
+    color: #838387;
+}
+
+.thanking-gift-image {
+    width: 300px;
+}
+.button-custmize2 {
+  height: 45px;
+  width: 140px;
+  background-image:linear-gradient(#ded410,rgb(192, 88, 64)) ;
+  border-radius: 10px;
+  border-width: 0px;
+  color: #ffffff;
+  padding: 10px;
+  margin: 10px;
+}
+.thanking-gift-name{
+  color: #d0b200;
+  font-size: 25px;
+  font-weight: 700;
+}
+/*-----------FOLLOW US SECTION-------*/
+.FOLLOW-US-SECTION{
+    background-color:white ;
+}
+.FOLLOW-US-name{
+    font-family: "bree serif";
+    font-size: 30px;
+    font-weight: 700;
+    color: black;
+}
+.follow-us-icon-container {
+    background-color: #faf7e8;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin: 15px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-right: 16px;
+    padding-left: 22px;
+  }
+  .icon {
+    color: #d0b200;
+    font-size: 35px;
+  }
+  /*----------FOOTER-SECTION----*/
+    .Footer-section{
+        background-color: #0d2436;
+    }
+    .food-munch-logo2{
+        height: 30vh;
+        width: 20vw;
+    }
+    .Footer-section-mailid{
+        color: #959ead;
+        font-family: "Roboto";
+        font-weight: bold;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+    .footer-section-address{
+        color: #959ead;
+        font-family: "Roboto";
+        font-size: 14px;
+    }
+
+
+    https://d1tgh8fmlzexmh.cloudfront.net/ccbp-responsive-website/food-munch-img.png
